@@ -11,6 +11,7 @@
 
 ### Blog Posts
 
+- [Why does go feel effortless?](https://judeadeniji.github.io/llms.txt/blog/why-does-go-feel-effortless.md): The scheduler is not the hard problem. The memory model is. A chase through Go's runtime to find out exactly what you lose when there is no garbage collector to pay for it.
 - [Why I Built Saskatoon Roofing Co.](https://judeadeniji.github.io/llms.txt/blog/contractor-growth-system.md): How I designed a contractor website and growth platform around the complete journey from a potential customer requesting an estimate to a contractor managing and closing the opportunity.
 - [Building go-ytm: The Journey of a Terminal YouTube Music Player](https://judeadeniji.github.io/llms.txt/blog/building-go-ytm.md): A deep dive into the architecture and development journey of go-ytm, a terminal-based YouTube Music player built with Go, Python, and mpv.
 - [The Dual-Binary Deployment Stack: Managed Cloud Ergonomics on Bare Metal](https://judeadeniji.github.io/llms.txt/blog/dual-binary-deployment-stack.md): How to decouple orchestration state from execution to achieve the developer experience of a managed PaaS without the overhead of Kubernetes or vendor lock-in.
