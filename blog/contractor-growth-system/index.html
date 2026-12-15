@@ -1,0 +1,393 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head><meta charset="UTF-8"><meta name="description" content="How I designed a contractor website and growth platform around the complete journey from a potential customer requesting an estimate to a contractor managing and closing the opportunity."><meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="canonical" href="https://judeadeniji.github.io/blog/contractor-growth-system/"><meta name="generator" content="Astro v7.3.2"><meta name="google-site-verification" content="T-4rFKnZQGBoANf2eim4xp3di2mWXE71OcLGbtBr8pE"><meta name="robots" content="index, follow"><!-- Open Graph --><meta property="og:type" content="article"><meta property="og:url" content="https://judeadeniji.github.io/blog/contractor-growth-system/"><meta property="og:title" content="Why I Built Saskatoon Roofing Co. | Oluwaferanmi Adeniji"><meta property="og:description" content="How I designed a contractor website and growth platform around the complete journey from a potential customer requesting an estimate to a contractor managing and closing the opportunity."><meta property="og:image" content="https://judeadeniji.github.io/blog/contractor-growth-system/og.png"><!-- Twitter --><meta property="twitter:card" content="summary_large_image"><meta property="twitter:url" content="https://judeadeniji.github.io/blog/contractor-growth-system/"><meta property="twitter:title" content="Why I Built Saskatoon Roofing Co. | Oluwaferanmi Adeniji"><meta property="twitter:description" content="How I designed a contractor website and growth platform around the complete journey from a potential customer requesting an estimate to a contractor managing and closing the opportunity."><meta property="twitter:image" content="https://judeadeniji.github.io/blog/contractor-growth-system/og.png"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://judeadeniji.github.io/#person","name":"Oluwaferanmi Adeniji","jobTitle":"Product Engineer","url":"https://judeadeniji.github.io/","image":"https://judeadeniji.github.io/avatar.png","sameAs":["https://github.com/Judeadeniji","https://www.linkedin.com/in/feranmi-adeniji","https://x.com/iam_feranmi_"]},{"@type":"TechArticle","headline":"Why I Built Saskatoon Roofing Co.","description":"How I designed a contractor website and growth platform around the complete journey from a potential customer requesting an estimate to a contractor managing and closing the opportunity.","datePublished":"2026-08-25T00:00:00.000Z","author":{"@id":"https://judeadeniji.github.io/#person"},"url":"https://judeadeniji.github.io/blog/contractor-growth-system/","image":"https://judeadeniji.github.io/blog/contractor-growth-system/og.png","publisher":{"@id":"https://judeadeniji.github.io/#person"}}]}</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"><title>Why I Built Saskatoon Roofing Co. | Oluwaferanmi Adeniji</title><!-- Prevent FOUC: apply theme before paint --><script>
+            (function() {
+                const stored = localStorage.getItem('theme');
+                if (stored === 'dark' || stored === 'light') {
+                    document.documentElement.classList.toggle('dark', stored === 'dark');
+                } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                    document.documentElement.classList.add('dark');
+                }
+            })();
+        </script><link rel="stylesheet" href="/_astro/Footer.Ou5fhlrf.css"></head><body class="bg-canvas text-foreground min-h-screen selection:bg-foreground selection:text-canvas flex flex-col items-center antialiased"><!-- Skip to content --><a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-100 focus:bg-foreground focus:text-canvas focus:px-4 focus:py-2 focus:text-sm focus:font-mono focus:rounded">Skip to content</a><div class="w-full max-w-5xl px-4 sm:px-6 pt-8 pb-12 flex flex-col gap-12 min-h-screen"><header class="flex items-center justify-between" data-astro-cid-nen7h5rs><a href="/" class="text-lg font-medium tracking-tight text-foreground hover:opacity-80 transition" data-astro-cid-nen7h5rs>Oluwaferanmi Adeniji</a><nav class="hidden md:flex items-center gap-5 text-sm font-mono text-muted-foreground" aria-label="Main navigation" data-astro-cid-nen7h5rs><a href="/" class="hover:text-foreground transition" data-astro-cid-nen7h5rs>Work</a><a href="/#capabilities" class="hover:text-foreground transition" data-astro-cid-nen7h5rs>What I build</a><a href="/blog" class="hover:text-foreground transition text-foreground" data-astro-cid-nen7h5rs>Blog</a><a href="https://github.com/Judeadeniji" target="_blank" rel="noopener noreferrer" class="hover:text-foreground transition" data-astro-cid-nen7h5rs>GitHub</a><a href="/#contact" class="hover:text-foreground transition" data-astro-cid-nen7h5rs>Contact</a><button id="theme-toggle" type="button" class="hover:text-foreground transition p-1 -mr-1" aria-label="Switch to dark mode" data-astro-cid-nen7h5rs><svg class="hidden dark:block w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" data-astro-cid-nen7h5rs><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" data-astro-cid-nen7h5rs></path></svg><svg class="block dark:hidden w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" data-astro-cid-nen7h5rs><path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" data-astro-cid-nen7h5rs></path></svg></button></nav><div class="flex items-center gap-2 md:hidden" data-astro-cid-nen7h5rs><button id="theme-toggle-mobile" type="button" class="hover:text-foreground transition p-1" aria-label="Switch to dark mode" data-astro-cid-nen7h5rs><svg class="hidden dark:block w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" data-astro-cid-nen7h5rs><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" data-astro-cid-nen7h5rs></path></svg><svg class="block dark:hidden w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" data-astro-cid-nen7h5rs><path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" data-astro-cid-nen7h5rs></path></svg></button><button id="mobile-menu-btn" type="button" class="p-1 hover:text-foreground transition" aria-label="Open menu" aria-expanded="false" data-astro-cid-nen7h5rs><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" data-astro-cid-nen7h5rs><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" data-astro-cid-nen7h5rs></path></svg></button></div><div id="mobile-menu" class="mobile-menu fixed inset-0 z-50 bg-canvas md:hidden" role="dialog" aria-label="Mobile navigation" data-astro-cid-nen7h5rs><nav class="flex flex-col items-center justify-center h-full gap-8 text-lg font-mono text-muted-foreground" data-astro-cid-nen7h5rs><span class="menu-link text-lg font-medium tracking-tight text-foreground" data-astro-cid-nen7h5rs>Oluwaferanmi Adeniji</span><a href="/" class="menu-link hover:text-foreground transition" data-astro-cid-nen7h5rs>Work</a><a href="/#capabilities" class="menu-link hover:text-foreground transition" data-astro-cid-nen7h5rs>What I build</a><a href="/blog" class="menu-link hover:text-foreground transition text-foreground" data-astro-cid-nen7h5rs>Blog</a><a href="https://github.com/Judeadeniji" target="_blank" rel="noopener noreferrer" class="menu-link hover:text-foreground transition" data-astro-cid-nen7h5rs>GitHub</a><a href="/#contact" class="menu-link hover:text-foreground transition" data-astro-cid-nen7h5rs>Contact</a></nav><button id="mobile-menu-close" type="button" class="absolute top-4 right-4 p-2 hover:text-foreground transition" aria-label="Close menu" data-astro-cid-nen7h5rs><svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" data-astro-cid-nen7h5rs><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" data-astro-cid-nen7h5rs></path></svg></button></div></header><script>
+  (function() {
+    function setupThemeToggle(btnId) {
+      const btn = document.getElementById(btnId);
+      if (!btn) return;
+      btn.addEventListener('click', () => {
+        const isDark = document.documentElement.classList.contains('dark');
+        const next = isDark ? 'light' : 'dark';
+        document.documentElement.classList.toggle('dark', next === 'dark');
+        localStorage.setItem('theme', next);
+      });
+    }
+
+    setupThemeToggle('theme-toggle');
+    setupThemeToggle('theme-toggle-mobile');
+
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    const closeBtn = document.getElementById('mobile-menu-close');
+
+    function closeMenu() {
+      menu.classList.remove('is-open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+
+    if (menuBtn && menu && closeBtn) {
+      menuBtn.addEventListener('click', () => {
+        menu.classList.add('is-open');
+        menuBtn.setAttribute('aria-expanded', 'true');
+        document.body.style.overflow = 'hidden';
+      });
+
+      closeBtn.addEventListener('click', closeMenu);
+
+      menu.addEventListener('click', (e) => {
+        const target = e.target;
+        if (target === menu || target.tagName === 'A') {
+          closeMenu();
+        }
+      });
+    }
+  })();
+</script><main id="main-content" class="flex-1 flex flex-col gap-12" tabindex="-1"><div class="animate-enter"><div class="flex items-center justify-between mb-8"><a href="/blog" class="text-sm font-mono text-muted-foreground hover:text-foreground transition">← Back</a><div class="text-sm font-mono text-tertiary">August 25, 2026</div></div><header class="mb-10"><h1 class="text-3xl sm:text-4xl font-semibold text-foreground tracking-tight leading-snug mb-3">Why I Built Saskatoon Roofing Co.</h1><div class="flex items-center gap-3 text-sm font-mono text-tertiary"><span>12 min read</span><span>·</span><span>Engineering</span></div></header><details class="group text-sm text-muted-foreground mb-10"><summary class="font-mono text-xs text-tertiary hover:text-foreground cursor-pointer transition select-none inline-flex items-center gap-1"><span>Table of Contents</span><span class="group-open:rotate-180 transition-transform text-[9px]">▾</span></summary><div class="mt-2 pl-3 space-y-1.5"><a href="#the-problem" class="block hover:text-foreground transition-colors "><span class="opacity-50 mr-2">#</span><span>The problem</span></a><a href="#the-idea" class="block hover:text-foreground transition-colors "><span class="opacity-50 mr-2">#</span><span>The idea</span></a><a href="#from-website-visitor-to-qualified-opportunity" class="block hover:text-foreground transition-colors "><span class="opacity-50 mr-2">#</span><span>From website visitor to qualified opportunity</span></a><a href="#why-i-focused-on-the-workflow" class="block hover:text-foreground transition-colors "><span class="opacity-50 mr-2">#</span><span>Why I focused on the workflow</span></a><a href="#the-estimate-workflow" class="block hover:text-foreground transition-colors "><span class="opacity-50 mr-2">#</span><span>The estimate workflow</span></a><a href="#designing-for-the-customer" class="block hover:text-foreground transition-colors "><span class="opacity-50 mr-2">#</span><span>Designing for the customer</span></a><a href="#step-1" class="block hover:text-foreground transition-colors pl-4"><span class="opacity-50 mr-2">#</span><span>Step 1</span></a><a href="#step-2" class="block hover:text-foreground transition-colors pl-4"><span class="opacity-50 mr-2">#</span><span>Step 2</span></a><a href="#step-3" class="block hover:text-foreground transition-colors pl-4"><span class="opacity-50 mr-2">#</span><span>Step 3</span></a><a href="#step-4" class="block hover:text-foreground transition-colors pl-4"><span class="opacity-50 mr-2">#</span><span>Step 4</span></a><a href="#step-5" class="block hover:text-foreground transition-colors pl-4"><span class="opacity-50 mr-2">#</span><span>Step 5</span></a><a href="#designing-for-the-business" class="block hover:text-foreground transition-colors "><span class="opacity-50 mr-2">#</span><span>Designing for the business</span></a><a href="#the-technical-challenge" class="block hover:text-foreground transition-colors "><span class="opacity-50 mr-2">#</span><span>The technical challenge</span></a><a href="#the-data-behind-the-workflow" class="block hover:text-foreground transition-colors "><span class="opacity-50 mr-2">#</span><span>The data behind the workflow</span></a><a href="#why-i-made-it-a-concept-project" class="block hover:text-foreground transition-colors "><span class="opacity-50 mr-2">#</span><span>Why I made it a concept project</span></a><a href="#what-i-learned-from-building-it" class="block hover:text-foreground transition-colors "><span class="opacity-50 mr-2">#</span><span>What I learned from building it</span></a><a href="#what-i-would-build-next" class="block hover:text-foreground transition-colors "><span class="opacity-50 mr-2">#</span><span>What I would build next</span></a><a href="#why-this-matters-beyond-contractors" class="block hover:text-foreground transition-colors "><span class="opacity-50 mr-2">#</span><span>Why this matters beyond contractors</span></a><a href="#the-reason-i-built-it" class="block hover:text-foreground transition-colors "><span class="opacity-50 mr-2">#</span><span>The reason I built it</span></a></div></details><article class="article-content text-base sm:text-lg"><p><img src="/images/blog/contractor-growth-system/hero.png" alt="Saskatoon Roofing Co. landing page showing the conversion-focused design"/></p>
+<p class="text-xl text-foreground font-medium mb-12">If you’re reading this, you aren’t actually looking for a roof in Saskatoon. You’re looking at my portfolio. I built this concept project, <a href="/work/sk-roofing">Saskatoon Roofing Co.</a>, to solve a massive problem I see in the home service industry every single day.</p>
+<p>A business website shouldn’t exist just to look good.</p>
+<p>It should help the business do something.</p>
+<p>It should help a potential customer understand what the business offers, make it easier for them to take the next step, and give the business a better way to manage what happens after that interaction.</p>
+<p>That idea is what led me to build <strong>Saskatoon Roofing Co.</strong>, a fictional roofing company built around my broader <strong>Contractor Growth System</strong> concept.</p>
+<p>The project combines a customer-facing roofing website with a lead intake flow, contractor dashboard, lead management, estimate creation, and customer approval workflow.</p>
+<p>The goal wasn’t to build another generic dashboard or another landing page.</p>
+<p>I wanted to explore what a complete digital workflow for a local contractor could look like when the website and the business process are designed together.</p>
+<h2 id="the-problem">The problem</h2>
+<p><img src="/images/blog/contractor-growth-system/generic-contact-form.png" alt="A typical contractor contact form with only basic fields"/></p>
+<p>Consider a homeowner who needs a new roof.</p>
+<p>They search for a local roofing company, visit its website, look through the services, and decide they want to learn more.</p>
+<p>The website says:</p>
+<p><strong>“Get in touch.”</strong></p>
+<p>They click the button and are presented with a familiar form:</p>
+<ul>
+<li>Name</li>
+<li>Email</li>
+<li>Phone</li>
+<li>Message</li>
+</ul>
+<p>They submit:</p>
+<blockquote>
+<p>“Hi, I need a quote for my roof.”</p>
+</blockquote>
+<p>The contractor receives the message.</p>
+<p>But the useful information is still missing.</p>
+<p>Someone may need to ask:</p>
+<ul>
+<li>What type of project is this?</li>
+<li>Where is the property?</li>
+<li>What does the existing roof look like?</li>
+<li>When are you looking to start?</li>
+<li>Do you have photos?</li>
+<li>What is the approximate scope?</li>
+<li>Is this a repair, replacement, or inspection?</li>
+</ul>
+<p>The customer may then have to provide that information across several messages or phone calls before the contractor has enough context to determine what to do next.</p>
+<p>There isn’t necessarily anything wrong with a basic contact form.</p>
+<p>The problem is that it treats every enquiry the same way, even when the business needs more specific information to understand the opportunity.</p>
+<p>That was the problem I wanted to explore.</p>
+<h2 id="the-idea">The idea</h2>
+<p><img src="/images/blog/contractor-growth-system/guided-project-request.png" alt="The guided project request flow replacing generic contact forms"/></p>
+<p>Instead of treating the website and the contractor’s internal workflow as completely separate systems, I wanted to connect them.</p>
+<p>The customer-facing side of the platform is designed around a guided project request.</p>
+<p>Rather than asking someone to write everything into one large message box, the system collects information in focused steps.</p>
+<p>The customer can:</p>
+<ul>
+<li>Select the service they need</li>
+<li>Describe the project</li>
+<li>Provide information about the property</li>
+<li>Choose a preferred timeline</li>
+<li>Upload relevant photos</li>
+<li>Provide their contact information</li>
+</ul>
+<p>The result isn’t just another message sitting in an inbox.</p>
+<p>It becomes a <strong>structured lead</strong>.</p>
+<p>That lead can then enter the contractor’s workflow.</p>
+<p>This is the central idea behind the project:</p>
+<p><strong>The website starts the process. The application continues it.</strong></p>
+<h2 id="from-website-visitor-to-qualified-opportunity">From website visitor to qualified opportunity</h2>
+<p><img src="/images/blog/contractor-growth-system/contractor-dashboard.png" alt="Contractor dashboard showing centralized lead management"/></p>
+<p>Once a request is submitted, the contractor can access it from a central dashboard.</p>
+<p>Instead of having to reconstruct the customer’s requirements from emails or messages, the relevant information is organized around the lead.</p>
+<p>The contractor can see:</p>
+<p><strong>Who is the customer?</strong></p>
+<p><strong>What service do they need?</strong></p>
+<p><strong>Where is the project?</strong></p>
+<p><strong>What information did they provide?</strong></p>
+<p><strong>What photos or documents did they upload?</strong></p>
+<p><strong>When do they want to get started?</strong></p>
+<p><strong>What has happened with the lead so far?</strong></p>
+<p>The lead can then move through a simple pipeline:</p>
+<p><strong>New → Contacted → Qualified → Estimate Sent → Won/Lost</strong></p>
+<p>I deliberately kept this workflow straightforward.</p>
+<p>The goal wasn’t to create a massive CRM with hundreds of features.</p>
+<p>It was to create a clear system where a contractor can quickly understand what has come in, what needs attention, and where each opportunity currently stands.</p>
+<h2 id="why-i-focused-on-the-workflow">Why I focused on the workflow</h2>
+<p>When building a personal project, it’s easy to start with technology.</p>
+<p>“Let me build something with React.”</p>
+<p>“Let me create an API.”</p>
+<p>“Let me use a database.”</p>
+<p>“Let me build a dashboard.”</p>
+<p>Those are useful exercises, but they don’t necessarily produce a meaningful product.</p>
+<p>For this project, I wanted to start somewhere else.</p>
+<p>I started with the workflow.</p>
+<p>What happens when someone discovers the business?</p>
+<p>What information does the business need?</p>
+<p>What happens when that information arrives?</p>
+<p>How should the business organize it?</p>
+<p>What happens after the lead is qualified?</p>
+<p>How does the contractor prepare an estimate?</p>
+<p>How does the customer receive it?</p>
+<p>What happens when the customer approves it?</p>
+<p>Once I understood those relationships, the features became much easier to define.</p>
+<p>The technology became a way of implementing the workflow rather than the reason for the project.</p>
+<h2 id="the-estimate-workflow">The estimate workflow</h2>
+<p><img src="/images/blog/contractor-growth-system/estimate-builder.png" alt="Estimate builder with line items, tax calculation, and total"/></p>
+<p>One part of the project I particularly wanted to explore was what happens after a lead has been qualified.</p>
+<p>A contractor shouldn’t have to start from scratch every time they need to prepare an estimate.</p>
+<p>The platform allows an estimate to be created directly from an existing lead.</p>
+<p>The contractor can add project costs such as:</p>
+<ul>
+<li>Materials</li>
+<li>Labor</li>
+<li>Removal</li>
+<li>Disposal</li>
+<li>Additional repairs</li>
+<li>Other project costs</li>
+</ul>
+<p>The system then calculates the subtotal, applicable tax, and total.</p>
+<p>Once the estimate is ready, it can be sent to the customer.</p>
+<p>The customer receives a dedicated estimate page where they can review:</p>
+<ul>
+<li>Project details</li>
+<li>Scope of work</li>
+<li>Line items</li>
+<li>Pricing</li>
+<li>Terms</li>
+<li>Total estimate</li>
+</ul>
+<p>They can then approve the estimate.</p>
+<p>That approval becomes part of the lead’s history.</p>
+<p>So instead of treating these as separate features, the platform connects them:</p>
+<p><strong>Lead → Estimate → Customer Review → Approval</strong></p>
+<p>That connection is what turns the project from a collection of screens into a business workflow.</p>
+<h2 id="designing-for-the-customer">Designing for the customer</h2>
+<p><img src="/images/blog/contractor-growth-system/multi-step-form.png" alt="Multi-step estimate request form broken into focused steps"/></p>
+<p>There is another side to the system that is just as important.</p>
+<p>The contractor needs useful information, but the customer shouldn’t feel like they’re completing an unnecessarily complicated application just to request an estimate.</p>
+<p>That’s why I designed the estimate request as a guided experience.</p>
+<p>Instead of putting every field on one page, the information is broken into smaller steps.</p>
+<h3 id="step-1">Step 1</h3>
+<p><strong>What can we help you with?</strong></p>
+<ul>
+<li>Roof replacement</li>
+<li>Roof repair</li>
+<li>Inspection</li>
+<li>Other</li>
+</ul>
+<h3 id="step-2">Step 2</h3>
+<p><strong>Tell us about the property.</strong></p>
+<ul>
+<li>Residential</li>
+<li>Commercial</li>
+<li>Other</li>
+</ul>
+<h3 id="step-3">Step 3</h3>
+<p><strong>When are you looking to get started?</strong></p>
+<ul>
+<li>As soon as possible</li>
+<li>Within 30 days</li>
+<li>1–3 months</li>
+<li>Just researching</li>
+</ul>
+<h3 id="step-4">Step 4</h3>
+<p><strong>Have photos of the project?</strong></p>
+<p>Upload them here.</p>
+<h3 id="step-5">Step 5</h3>
+<p><strong>How can we reach you?</strong></p>
+<ul>
+<li>Name</li>
+<li>Phone</li>
+<li>Email</li>
+<li>Address</li>
+</ul>
+<p>The customer gets a focused experience rather than a long form.</p>
+<p>The contractor gets much more useful information.</p>
+<p>That balance was one of the main UX decisions behind the project.</p>
+<h2 id="designing-for-the-business">Designing for the business</h2>
+<p><img src="/images/blog/contractor-growth-system/dashboard-overview.png" alt="Dashboard overview with lead counts, pipeline value, and quick actions"/></p>
+<p>The contractor dashboard is intentionally different from the customer-facing experience.</p>
+<p>The customer experience is focused on <strong>reducing friction</strong>.</p>
+<p>The contractor experience is focused on <strong>clarity and action</strong>.</p>
+<p>When a contractor logs in, the dashboard should immediately communicate the current state of the business.</p>
+<p>For the purposes of this concept project, the dashboard uses fictional demo data such as:</p>
+<p><strong>12 New Leads</strong></p>
+<p><strong>18 Contacted</strong></p>
+<p><strong>7 Estimates Sent</strong></p>
+<p><strong>4 Won</strong></p>
+<p><strong>$184,500 Estimated Pipeline</strong></p>
+<p>These numbers are <strong>demonstration data</strong>, not results from a real roofing company.</p>
+<p>They exist to make the interface feel like a working application and to demonstrate how the dashboard could communicate useful business information.</p>
+<p>From there, the contractor can move directly into the leads that need attention.</p>
+<p>The lead detail page brings together:</p>
+<ul>
+<li>Customer information</li>
+<li>Project details</li>
+<li>Uploaded photos</li>
+<li>Notes</li>
+<li>Activity history</li>
+<li>Estimate information</li>
+<li>Lead status</li>
+</ul>
+<p>The goal is simple:</p>
+<p><strong>Less searching. More action.</strong></p>
+<h2 id="the-technical-challenge">The technical challenge</h2>
+<p>Although the interface is designed to feel straightforward, there is quite a lot happening underneath it.</p>
+<p>A single customer request can move through several connected parts of the system:</p>
+<p><strong>Customer</strong></p>
+<p>↓</p>
+<p><strong>Lead</strong></p>
+<p>↓</p>
+<p><strong>Attachments</strong></p>
+<p>↓</p>
+<p><strong>Notes</strong></p>
+<p>↓</p>
+<p><strong>Activity</strong></p>
+<p>↓</p>
+<p><strong>Estimate</strong></p>
+<p>↓</p>
+<p><strong>Estimate Items</strong></p>
+<p>↓</p>
+<p><strong>Customer Approval</strong></p>
+<p>That means the application needs a data model that reflects those relationships.</p>
+<p>It also introduces a number of engineering concerns:</p>
+<ul>
+<li>Authentication</li>
+<li>Authorization</li>
+<li>Server-side validation</li>
+<li>File uploads</li>
+<li>API requests</li>
+<li>Estimate calculations</li>
+<li>Notifications</li>
+<li>Lead status transitions</li>
+<li>Customer access</li>
+<li>Contractor access</li>
+</ul>
+<p>For example, a customer shouldn’t be able to access another customer’s estimate simply because they know an ID.</p>
+<p>A contractor employee shouldn’t automatically have access to every administrative operation.</p>
+<p>A lead shouldn’t be able to move into an invalid state.</p>
+<p>And an estimate’s final amount shouldn’t depend entirely on values that can be manipulated in the browser.</p>
+<p>These details aren’t always visible when looking at a screenshot, but they’re important when building software around a real business workflow.</p>
+<h2 id="the-data-behind-the-workflow">The data behind the workflow</h2>
+<p>The application is structured around the relationships between the major entities rather than treating every feature as an isolated component.</p>
+<p>At a high level, the system revolves around:</p>
+<p><strong>Companies</strong></p>
+<p>The business using the platform.</p>
+<p><strong>Users</strong></p>
+<p>People who have access to the contractor application.</p>
+<p><strong>Customers</strong></p>
+<p>People requesting services.</p>
+<p><strong>Leads</strong></p>
+<p>The project opportunities generated through the public website.</p>
+<p><strong>Attachments</strong></p>
+<p>Photos and documents associated with a project.</p>
+<p><strong>Notes and Activity</strong></p>
+<p>The history of what has happened with a lead.</p>
+<p><strong>Estimates</strong></p>
+<p>Pricing proposals created for qualified opportunities.</p>
+<p><strong>Estimate Items</strong></p>
+<p>The individual costs that make up an estimate.</p>
+<p>This structure allows information to follow the customer journey instead of becoming disconnected as the workflow progresses.</p>
+<h2 id="why-i-made-it-a-concept-project">Why I made it a concept project</h2>
+<p><img src="/images/blog/contractor-growth-system/hero.png" alt="Saskatoon Roofing Co. concept project"/></p>
+<p>Saskatoon Roofing Co. is a <strong>self-initiated concept project</strong>.</p>
+<p>It wasn’t commissioned by a real roofing company.</p>
+<p>The company itself is fictional, and the customers, leads, estimates, pipeline values, and other records shown throughout the application are demo data.</p>
+<p>I wanted to be explicit about that because the purpose of the project isn’t to present fictional numbers as real business results.</p>
+<p>The purpose is to demonstrate how I would approach a realistic business problem.</p>
+<p>I took a contractor scenario and worked through it from:</p>
+<p><strong>Problem → Requirements → User experience → Data model → API → Application → Workflow</strong></p>
+<p>That process is what I wanted the project to demonstrate.</p>
+<h2 id="what-i-learned-from-building-it">What I learned from building it</h2>
+<p>One of the biggest things this project reinforced for me is that software development isn’t just about implementing features.</p>
+<p>It’s about making decisions.</p>
+<p>For example, I could have made the estimate request a single long form.</p>
+<p>It would have been simpler to build.</p>
+<p>But it would have created a more cumbersome experience for the person submitting it.</p>
+<p>I could have built the contractor dashboard as a collection of tables.</p>
+<p>That would have been straightforward.</p>
+<p>But a contractor doesn’t necessarily need more tables.</p>
+<p>They need to know:</p>
+<p><strong>What came in?</strong></p>
+<p><strong>What needs attention?</strong></p>
+<p><strong>Where is each opportunity in the process?</strong></p>
+<p>I could also have treated estimates as a completely separate feature.</p>
+<p>Instead, I connected them directly to leads because the estimate is a natural continuation of the sales workflow.</p>
+<p>Those decisions are just as important as the code itself.</p>
+<h2 id="what-i-would-build-next">What I would build next</h2>
+<p>If this concept were developed into a production system for an actual contractor, there are several areas I would consider extending.</p>
+<p>The next stage could include:</p>
+<ul>
+<li>Appointment scheduling</li>
+<li>Automated follow-ups</li>
+<li>SMS notifications</li>
+<li>Customer accounts</li>
+<li>Job management</li>
+<li>Invoicing</li>
+<li>Payment processing</li>
+<li>Review management</li>
+<li>Lead source tracking</li>
+<li>More advanced reporting</li>
+<li>Employee scheduling</li>
+</ul>
+<p>But I deliberately didn’t try to include every possible feature in the initial concept.</p>
+<p>A good product doesn’t need to solve everything at once.</p>
+<p>It needs to solve its core problem well.</p>
+<p>For this project, that core problem is connecting:</p>
+<p><strong>Customer acquisition → Lead management → Estimating → Customer approval</strong></p>
+<h2 id="why-this-matters-beyond-contractors">Why this matters beyond contractors</h2>
+<p>Although I designed this particular system around a roofing company, the underlying idea isn’t limited to contractors.</p>
+<p>Different businesses have different workflows.</p>
+<p>A property company could connect enquiries to property viewings and applications.</p>
+<p>A professional service firm could connect enquiries to consultations and client onboarding.</p>
+<p>A restaurant could connect its website to reservations and ordering.</p>
+<p>An e-commerce business could connect marketing, orders, customers, and fulfilment.</p>
+<p>The exact workflow changes from business to business.</p>
+<p>The principle doesn’t:</p>
+<blockquote>
+<p><strong>Software should make the business’s work easier, not simply give it another place to work.</strong></p>
+</blockquote>
+<h2 id="the-reason-i-built-it">The reason I built it</h2>
+<p>I built Saskatoon Roofing Co. because I wanted a portfolio project that demonstrated more than my ability to create a polished interface.</p>
+<p>I wanted to demonstrate that I can take a business scenario, think through the customer journey, identify where software can improve the workflow, design the experience around those requirements, model the underlying data, and build the different pieces into one connected application.</p>
+<p>The result is a fictional concept project, but the approach is the same approach I would bring to a real client project.</p>
+<p><strong>Understand the business.</strong></p>
+<p><strong>Understand the customer.</strong></p>
+<p><strong>Understand the workflow.</strong></p>
+<p><strong>Then build the software around it.</strong></p></article><div class="mt-14"><div class="flex items-start gap-4"><img src="/_astro/avatar.Y36yt0n6_Z2uGIKh.webp" alt="Oluwaferanmi Adeniji" loading="lazy" decoding="async" width="44" height="44" class="size-11 shrink-0 object-cover"><div><div class="text-base font-medium text-foreground mb-0.5">Oluwaferanmi Adeniji</div><div class="text-sm text-tertiary mb-2">Product Engineer</div><div class="flex flex-wrap gap-3 text-sm text-muted-foreground"><a href="https://x.com/iam_feranmi_" target="_blank" rel="noopener noreferrer" class="hover:text-foreground transition">Twitter</a><a href="https://github.com/Judeadeniji" target="_blank" rel="noopener noreferrer" class="hover:text-foreground transition">GitHub</a><a href="https://cal.com/oluwaferanmi" target="_blank" rel="noopener noreferrer" class="hover:text-foreground transition">Book a Call</a></div></div></div></div><div class="mt-10 pt-6 flex items-center justify-between text-sm font-mono text-tertiary"><a href="/blog" class="text-muted-foreground hover:text-foreground transition">← Blog</a></div></div><footer class="text-sm font-mono text-tertiary pt-8"><div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3"><span>© 2026 Oluwaferanmi Adeniji</span><div class="flex items-center gap-4"><a href="https://x.com/iam_feranmi_" target="_blank" rel="noopener noreferrer" class="hover:text-foreground transition">Twitter</a><a href="https://github.com/Judeadeniji" target="_blank" rel="noopener noreferrer" class="hover:text-foreground transition">GitHub</a><a href="mailto:adenijiferanmi64@gmail.com" class="hover:text-foreground transition">adenijiferanmi64@gmail.com</a></div></div></footer></main></div><!-- Theme toggle script --><script>
+            function getTheme() {
+                const stored = localStorage.getItem('theme');
+                if (stored) return stored;
+                return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            }
+
+            function setTheme(theme) {
+                document.documentElement.classList.toggle('dark', theme === 'dark');
+                localStorage.setItem('theme', theme);
+                const btn = document.getElementById('theme-toggle');
+                if (btn) btn.setAttribute('aria-label', theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+            }
+
+            // Listen for system preference changes
+            window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => {
+                if (!localStorage.getItem('theme')) {
+                    setTheme(e.matches ? 'dark' : 'light');
+                }
+            });
+        </script></body></html>
