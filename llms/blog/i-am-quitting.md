@@ -1,8 +1,8 @@
 # I'm Quitting.
 
-> AI has made the traditional tech mindset obsolete. Here is why the golden era is over, and exactly how you must evolve to survive the purge.
+> When AI writes the boilerplate, the work moves to design, constraints, and accountability. Why I stopped defining myself as a coder.
 
-**Date:** 6/1/2026  
+**Date:** 2026-06-01  
 **Category:** Career
 
 **What is the AI-First Architect Evolution?**  

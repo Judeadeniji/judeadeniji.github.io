@@ -2,10 +2,10 @@
 
 > Carrying the system to every page was the easy half. The hard half was adding a Nothing-style glyph layer without turning a strict site into a noisy one.
 
-**Date:** 12/16/2026  
+**Date:** 2026-12-16  
 **Category:** Design
 
-# How does a Swiss site grow a second alphabet?
+## How does a Swiss site grow a second alphabet?
 
 **TL;DR:** A strict system plus a decorative second system is how sites become noisy. The glyph layer was allowed in on one condition — a glyph is a status display, not decoration — and that condition decided every placement, every deletion, and the size of the footer signature. What it did not decide is the edge of the character set.
 

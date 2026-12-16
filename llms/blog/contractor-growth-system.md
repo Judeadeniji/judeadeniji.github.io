@@ -2,10 +2,10 @@
 
 > How I designed a contractor website and growth platform around the complete journey from a potential customer requesting an estimate to a contractor managing and closing the opportunity.
 
-**Date:** 8/25/2026  
+**Date:** 2026-08-25  
 **Category:** Engineering
 
-![Saskatoon Roofing Co. landing page showing the conversion-focused design](/images/blog/contractor-growth-system/hero.png)
+![Saskatoon Roofing Co. landing page showing the conversion-focused design](/images/blog/contractor-growth-system/hero.webp)
 
 <p class="text-xl text-foreground font-medium mb-12">If you're reading this, you aren't actually looking for a roof in Saskatoon. You're looking at my portfolio. I built this concept project, [Saskatoon Roofing Co.](/work/sk-roofing), to solve a massive problem I see in the home service industry every single day.</p>
 
@@ -69,8 +69,6 @@ The problem is that it treats every enquiry the same way, even when the business
 That was the problem I wanted to explore.
 
 ## The idea
-
-![The guided project request flow replacing generic contact forms](/images/blog/contractor-growth-system/guided-project-request.png)
 
 Instead of treating the website and the contractor's internal workflow as completely separate systems, I wanted to connect them.
 
@@ -272,8 +270,6 @@ That balance was one of the main UX decisions behind the project.
 
 ## Designing for the business
 
-![Dashboard overview with lead counts, pipeline value, and quick actions](/images/blog/contractor-growth-system/dashboard-overview.png)
-
 The contractor dashboard is intentionally different from the customer-facing experience.
 
 The customer experience is focused on **reducing friction**.
@@ -417,7 +413,7 @@ This structure allows information to follow the customer journey instead of beco
 
 ## Why I made it a concept project
 
-![Saskatoon Roofing Co. concept project](/images/blog/contractor-growth-system/hero.png)
+![Saskatoon Roofing Co. concept project](/images/blog/contractor-growth-system/hero.webp)
 
 Saskatoon Roofing Co. is a **self-initiated concept project**.
 

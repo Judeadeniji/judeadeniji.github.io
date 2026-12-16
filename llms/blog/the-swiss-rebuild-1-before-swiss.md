@@ -2,10 +2,10 @@
 
 > The redesign did not start with a doctrine. It started with a reverted experiment, a measured 12-column grid, and a hard right edge that looked correct for two hours.
 
-**Date:** 12/16/2026  
+**Date:** 2026-12-16  
 **Category:** Design
 
-# What did this site believe before it was Swiss?
+## What did this site believe before it was Swiss?
 
 **TL;DR:** The morning of 15 December produced a working design with no aesthetic doctrine: two pillars, one 12-column grid, one type ladder, and a hard right edge. The first three survived the afternoon. The edge did not, and the screenshots that verified it could not tell me it was wrong.
 

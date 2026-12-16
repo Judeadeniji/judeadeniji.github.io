@@ -2,10 +2,10 @@
 
 > A code article needed a plate, a portrait had been shrunk to its pixels, and the site still had the old favicon. Three kinds of image, three different answers, and the same question underneath.
 
-**Date:** 12/16/2026  
+**Date:** 2026-12-16  
 **Category:** Design
 
-# What image does each thing deserve?
+## What image does each thing deserve?
 
 **TL;DR:** Three things needed an image, and each one needed a different kind. Code should be shown as code, generated once and committed; a face should be shown at the size it is meant to be seen; a mark should be legible at 16px before it is pretty at 128px. Each answer came from the medium rather than from taste, and the portrait is still the one with a loose end.
 

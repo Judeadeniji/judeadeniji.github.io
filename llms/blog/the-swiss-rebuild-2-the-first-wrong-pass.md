@@ -2,10 +2,10 @@
 
 > At 12:26 the Swiss system loaded and the site was rebuilt in one commit. By evening, five things about that pass were wrong. Which corrections came from the doctrine, and which came from review?
 
-**Date:** 12/16/2026  
+**Date:** 2026-12-16  
 **Category:** Design
 
-# When the doctrine arrives, what survives the first pass?
+## When the doctrine arrives, what survives the first pass?
 
 **TL;DR:** The first Swiss pass rebuilt the whole site in one commit and was wrong in five places by evening. Only one of the five corrections followed from the doctrine. The rest came from measuring and looking. What survived contact was whatever the doctrine made checkable, not whatever sounded consistent.
 

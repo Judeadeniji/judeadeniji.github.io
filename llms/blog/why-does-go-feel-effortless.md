@@ -2,10 +2,10 @@
 
 > The scheduler is not the hard problem. The memory model is. A chase through Go's runtime to find out exactly what you lose when there is no garbage collector to pay for it.
 
-**Date:** 12/15/2026  
+**Date:** 2026-12-15  
 **Category:** Deep Dives
 
-# Why does `go` feel effortless?
+## Why does `go` feel effortless?
 
 **TL;DR:** Go's "effortless" `go` is earned only at the price of the memory model. Remove the tracing GC, and captured data dies with its allocator — the scheduler cannot save you. The two mechanisms — a tracing GC and growable stacks with a netpoller — are not scaffolding; they are the floor. This article earns the suspicion that the memory model, not the scheduler, is the hard problem.
 

@@ -2,10 +2,10 @@
 
 > The redesign's last failures were not doctrine violations. A footer that stacked on mobile, a menu that stayed open, one letter that read as another, and a heading tag nobody had styled — each one at a joint between rules.
 
-**Date:** 12/16/2026  
+**Date:** 2026-12-16  
 **Category:** Design
 
-# What does the system forget?
+## What does the system forget?
 
 **TL;DR:** Every rule in the system was about a component. The failures that outlasted the rebuild were about the seams: a footer that signed off twice and stacked on mobile, a menu that stayed open, a letter one dot from another, numerals that were legible and still deleted, an icon file nobody had packaged, and a heading tag with no rule. A design system can tell you what a footer is. It cannot tell you that your footer is two footers.
 
