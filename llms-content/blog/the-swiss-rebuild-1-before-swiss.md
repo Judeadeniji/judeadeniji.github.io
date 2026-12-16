@@ -29,7 +29,7 @@ By 10:24 the site had a system, just not a Swiss one. Four beliefs, in the order
 
 The steelman for the seven-section homepage is easy to write, because it is the standard portfolio argument: a visitor may arrive wanting your capabilities, or your open source, or your background, and making them click for it loses the ones who don't bother. That is a real cost. It lost because a homepage with seven sections argues for nothing in particular. Four sections can be read in one screen; seven have to be navigated. The trim moved information rather than deleting it — every removed section still exists one click away — which is the difference between editing and cutting.
 
-![The homepage in its pre-Swiss state: two-pillar layout, mono meta in a right-hand rail, no photography](/images/blog/redesigning-this-site/home-hard-right-rail.jpg)
+![The homepage in its pre-Swiss state: two-pillar layout, mono meta in a right-hand rail, no photography](/images/blog/the-swiss-rebuild/home-hard-right-rail.jpg)
 
 *The morning homepage: Selected Work and Writing only, mono meta living in columns 9–12. The type is still Inter, and every margin is a hard container edge.*
 
@@ -47,7 +47,7 @@ Because it was consistent. The header nav was flush right, so the metadata rail 
 
 Consistency is not correctness. A right edge is a legitimate composition; it gives a page a spine and makes marginalia feel intentional. What it cannot do is survive a change of doctrine. At 12:26 the direction became flush left, and the right edge was not adjusted. It was reversed wholesale. The thing that looked like a system at 10:24 was a set of alignments that happened to agree.
 
-![The same homepage minutes later, meta pushed to a hard right edge: right-aligned role lines, right-aligned dates, "view all" at the container edge](/images/blog/redesigning-this-site/home-hard-right-edge.jpg)
+![The same homepage minutes later, meta pushed to a hard right edge: right-aligned role lines, right-aligned dates, "view all" at the container edge](/images/blog/the-swiss-rebuild/home-hard-right-edge.jpg)
 
 *The hard-right-edge iteration. This was a deliberate morning decision, later reversed wholesale — "flush left, nothing right-aligned" was a correction, not a starting axiom.*
 
@@ -74,7 +74,7 @@ The interesting question is not why the edge changed. It is why the morning felt
 
 What makes that uncomfortable is that the measurement habit could not have caught it. The screenshots could tell me the edge was flush; they could not tell me it was wrong. Every check the morning ran, it ran against the morning's own intentions. The only thing that found the error was changing the doctrine and watching what broke — and that is a decision, not a measurement. I still do not have a check that would have found it earlier.
 
-Next: [part 2 — when the doctrine arrives, what survives the first pass?](/blog/redesigning-this-site-2-the-first-wrong-pass)
+Next: [part 2 — when the doctrine arrives, what survives the first pass?](/blog/the-swiss-rebuild-2-the-first-wrong-pass)
 
 [^1]: `fc1229e` (*feat(homepage): always highlight the latest blog post*) at 09:12 and `a8ecbfe` (*revert(homepage): restore featured highlight and feature go deep dive*) at 09:17. The investigation is 3,686 words by `wc -w`. The revert was cheaper than debugging around the signal, which is the whole argument.
 [^2]: Screenshot rounds ran at 390, 768, 900, 1024, 1280, and 1440, plus overflow probes at 360 and 390. The full file list stays in the commit history rather than the post.

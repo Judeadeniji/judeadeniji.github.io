@@ -33,11 +33,11 @@ The second failure was worse because it looked fine on desktop. The plate compon
 
 The arithmetic is simple and unforgiving: a 1600×686 image in a 4:3 frame loses `1600 − (686 × 4/3) = 1600 − 915 = 685px` of width, or 43% of the image. At 390px the code was not small; it was gone. A figure that is correct at one viewport and cropped at another is not a figure.
 
-![The Go article on desktop: the uncropped 4:3 code plate beneath the title](/images/blog/redesigning-this-site/go-article-desktop.jpg)
+![The Go article on desktop: the uncropped 4:3 code plate beneath the title](/images/blog/the-swiss-rebuild/go-article-desktop.jpg)
 
 *Desktop: the whole frame, code legible, nothing cropped.*
 
-![The Go article on mobile: the same plate, whole, at phone width](/images/blog/redesigning-this-site/go-article-mobile.jpg)
+![The Go article on mobile: the same plate, whole, at phone width](/images/blog/the-swiss-rebuild/go-article-mobile.jpg)
 
 *390px: the same plate, whole. Nothing is lost, because the asset was rebuilt at the ratio the plate actually uses.*
 
@@ -55,7 +55,7 @@ The same reasoning had to be applied twice. The article colophon's portrait had 
 
 The favicon was the last piece of old branding: a green `#22c55e` terminal prompt on a rounded dark tile, `rx="28"`, every rule of the new system broken at once. Six candidates were drawn and rendered at 128px and at **true 16px**, the second row pixel-scaled ×8 so the tab-size version could be judged honestly.[^2]
 
-![The old favicon at large: a green terminal prompt on a rounded dark tile](/images/blog/redesigning-this-site/favicon-before.png)
+![The old favicon at large: a green terminal prompt on a rounded dark tile](/images/blog/the-swiss-rebuild/favicon-before.png)
 
 *The mark being replaced: borrowed developer motif, one saturated hue, a corner radius from another system.*
 
@@ -68,13 +68,13 @@ At 128px most of them worked. At 16px the field narrowed:
 - `F` alone was cleanest and lost the tie to the headline's full stop.
 - `A` plus a period smudged at 16px, the period collapsing into the A's foot.
 
-![Six favicon candidates at 128px over their true 16px renders: square-cut prompt, A, period squares, F with period, plain F, A with period](/images/blog/redesigning-this-site/favicon-candidates.png)
+![Six favicon candidates at 128px over their true 16px renders: square-cut prompt, A, period squares, F with period, plain F, A with period](/images/blog/the-swiss-rebuild/favicon-candidates.png)
 
 *Six candidates, each shown at 128px and again at true 16px, pixel-scaled so the tab version can be judged.*
 
 The final mark is a full-bleed square field with no rounding and an ink/canvas pair that inverts in dark mode. The same geometry was then made into `LogoMark.astro`, an inline SVG whose fills use the site's theme tokens, so it inverts with the site's toggle rather than the OS setting. Rendered at 32px in the header and 24px in the mobile menu, it stays crisp at any size because it is vector; the 1024×1024 PNG exists only for contexts that need an image file.
 
-![The final favicon rendered at 16px, 32px, and 128px](/images/blog/redesigning-this-site/favicon-final-sizes.png)
+![The final favicon rendered at 16px, 32px, and 128px](/images/blog/the-swiss-rebuild/favicon-final-sizes.png)
 
 *The winner at tab size and at portfolio size: the period is the point.*
 
@@ -90,7 +90,7 @@ The portrait is the one answer with a loose end. The source is 194×194. At 96px
 
 n.b. The favicon `.ico` was still the old single-size placeholder through all of this, because designing the mark and packaging it are separate jobs. That is part 5.
 
-Next: [part 4 — how does a Swiss site grow a second alphabet?](/blog/redesigning-this-site-4-the-glyph-layer)
+Next: [part 4 — how does a Swiss site grow a second alphabet?](/blog/the-swiss-rebuild-4-the-glyph-layer)
 
 [^1]: `postPlate()` in `src/lib/images.ts` is a switch over post ids. It is deliberately boring: the less it knows, the less it can drift from the article.
 [^2]: Rendering at true 16px matters because a browser tab is roughly 16×16. A mark judged only at 128px is judged at a size nobody sees.

@@ -23,11 +23,11 @@ Most of the pass was mechanical, and it is worth separating that from the parts 
 
 Every other route moved onto the wide container and the spacing scale: about, blog index, category pages, articles, and case studies. The 404 and 500 pages became posters — eyebrow, two-line display headline with line masks, one arrow-in-circle action. The resume was rewritten standalone onto the project tokens: Plex, flush left, eyebrow section heads, no `border-bottom` rules, and print forcing the light palette.
 
-![The rebuilt resume: flush left, eyebrow section heads, competencies as two-column rows](/images/blog/redesigning-this-site-glyph/resume.jpg)
+![The rebuilt resume: flush left, eyebrow section heads, competencies as two-column rows](/images/blog/the-swiss-rebuild-glyph/resume.jpg)
 
 *A standalone page rebuilt entirely on site tokens — the least visible work of the pass, and the most tedious.*
 
-![The header after the Swiss pass: the F. mark at 32px beside the name, flush on the left axis with the nav at right](/images/blog/redesigning-this-site/header-logo-desktop.png)
+![The header after the Swiss pass: the F. mark at 32px beside the name, flush on the left axis with the nav at right](/images/blog/the-swiss-rebuild/header-logo-desktop.png)
 
 *The header lockup: mark and name on the left axis, navigation at the right. The F. is the same geometry as the favicon that arrives in part three.*
 
@@ -51,7 +51,7 @@ The rule that survived is narrower and more useful: imagery is monochrome, code 
 
 The imagery half of the rule held without argument. Every photograph on the site went black-and-white and lost its border: the facade plate, the portrait, and the case-study shots. That is the one place where the Swiss brief and the owner's constraint agreed completely, and the result is that the only colour left on a page is the part the reader has to decode.
 
-![Homepage after the monochrome pass: poster headline, enlarged portrait beside the colophon, black-and-white facade plate, borderless and unframed](/images/blog/redesigning-this-site/home-after-monochrome.jpg)
+![Homepage after the monochrome pass: poster headline, enlarged portrait beside the colophon, black-and-white facade plate, borderless and unframed](/images/blog/the-swiss-rebuild/home-after-monochrome.jpg)
 
 *Monochrome, borderless, and unframed: colour is now reserved for code and for status.*
 
@@ -63,15 +63,15 @@ Symmetry says yes. If some posts open with a plate, the index looks uneven witho
 
 It lost because a photograph that contradicts its subject is worse than no photograph. The GoLodge plate had been a resort pool with palms; the product books hotel rooms, so the plate was a holiday advert. Testgraders had classroom tablets; the product is a marking loop, so the plate was generic edtech. The fix was a contact-sheet process: 26 candidate photographs, six sheets tiled with ffmpeg, all checked for a 200, and then looked at before any pick.
 
-![Contact sheet of GoLodge candidates: resort pool at dusk, hotel bedroom, palms, ocean room, current pool shot](/images/blog/redesigning-this-site/plate-candidates-golodge.jpg)
+![Contact sheet of GoLodge candidates: resort pool at dusk, hotel bedroom, palms, ocean room, current pool shot](/images/blog/the-swiss-rebuild/plate-candidates-golodge.jpg)
 
 *The GoLodge shortlist. Every candidate is a nice photograph; most are about holidays rather than about booking a room.*
 
-![Contact sheet of Testgraders candidates: classroom tablets, people with laptops, paperwork and laptop, study desk, teacher, handwritten notes](/images/blog/redesigning-this-site/plate-candidates-testgraders.jpg)
+![Contact sheet of Testgraders candidates: classroom tablets, people with laptops, paperwork and laptop, study desk, teacher, handwritten notes](/images/blog/the-swiss-rebuild/plate-candidates-testgraders.jpg)
 
 *The Testgraders shortlist. Generic edtech, at six different exposures.*
 
-![Contact sheet of deployment-post candidates: current code screenshot, server corridor, network cables, server row](/images/blog/redesigning-this-site/plate-candidates-deployment.jpg)
+![Contact sheet of deployment-post candidates: current code screenshot, server corridor, network cables, server row](/images/blog/the-swiss-rebuild/plate-candidates-deployment.jpg)
 
 *The deployment shortlist, where the subject was easier: the post is about bare metal, so bare metal wins.*
 
@@ -91,7 +91,7 @@ That is what the title question actually resolves to. What survives a first pass
 
 n.b. It is still not clear to me whether "no red" is right in general or right for this site. The argument from one hue is strong here because the site already had an opacity hierarchy. A site without one might reasonably keep red. I would want to see it tried before claiming the rule travels.
 
-Next: [part 3 — what image does each thing deserve?](/blog/redesigning-this-site-3-the-honest-image)
+Next: [part 3 — what image does each thing deserve?](/blog/the-swiss-rebuild-3-the-honest-image)
 
 [^1]: `7f34fbf` — *feat(design): rebuild on the Swiss design skill system* — 29 files. The correction round followed as `3236992`, 10 files, including the generated goroutine plate.
 [^2]: The served HTML confirmed coloured token spans (`#D73A49`, `#6F42C1`, `#24292E`), which is a better proof than trusting the theme config: the question is what the browser got, not what the config intended.
