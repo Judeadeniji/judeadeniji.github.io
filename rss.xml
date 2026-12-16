@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Oluwaferanmi Adeniji | Writing</title>
+    <link>https://judeadeniji.github.io/blog/</link>
+    <atom:link href="https://judeadeniji.github.io/rss.xml" rel="self" type="application/rss+xml" />
+    <description>Essays on design systems, web architecture, infrastructure, and software engineering by Oluwaferanmi Adeniji.</description>
+    <language>en-NG</language>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>How to build a 3×5 dot-matrix font in CSS</title>
+      <link>https://judeadeniji.github.io/blog/3x5-dot-matrix-font/</link>
+      <guid isPermaLink="true">https://judeadeniji.github.io/blog/3x5-dot-matrix-font/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Store a 3×5 dot-matrix alphabet as five rows of bits, render it with CSS grid, scale it by container width, and fix glyphs that collide at 16px.</description>
+      <category>Design</category>
+    </item>
+    <item>
+      <title>How to make a favicon that survives 16px</title>
+      <link>https://judeadeniji.github.io/blog/favicon-that-survives-16px/</link>
+      <guid isPermaLink="true">https://judeadeniji.github.io/blog/favicon-that-survives-16px/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A repeatable favicon pipeline: judge candidates at true 16px, draw a vector mark, package a multi-size .ico, and verify what browsers receive.</description>
+      <category>Design</category>
+    </item>
+    <item>
+      <title>A one-hue opacity palette that passes WCAG AA in light and dark mode</title>
+      <link>https://judeadeniji.github.io/blog/one-hue-opacity-palette/</link>
+      <guid isPermaLink="true">https://judeadeniji.github.io/blog/one-hue-opacity-palette/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Build a monochrome palette from one ink hue and opacity steps, measure every text level against 4.5:1, and use the ink itself as the accent.</description>
+      <category>Design</category>
+    </item>
+    <item>
+      <title>What did this site believe before it was Swiss?</title>
+      <link>https://judeadeniji.github.io/blog/the-swiss-rebuild-1-before-swiss/</link>
+      <guid isPermaLink="true">https://judeadeniji.github.io/blog/the-swiss-rebuild-1-before-swiss/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Minimal styling is not minimal composition: a quiet homepage with seven stacked sections still felt cluttered, and the rebuild began there.</description>
+      <category>Design</category>
+    </item>
+    <item>
+      <title>When the doctrine arrives, what survives the first pass?</title>
+      <link>https://judeadeniji.github.io/blog/the-swiss-rebuild-2-the-first-wrong-pass/</link>
+      <guid isPermaLink="true">https://judeadeniji.github.io/blog/the-swiss-rebuild-2-the-first-wrong-pass/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The Swiss system loaded at 12:26 and rebuilt the site in one commit. By evening, five things were wrong; only one correction came from the doctrine.</description>
+      <category>Design</category>
+    </item>
+    <item>
+      <title>What image does each thing deserve?</title>
+      <link>https://judeadeniji.github.io/blog/the-swiss-rebuild-3-the-honest-image/</link>
+      <guid isPermaLink="true">https://judeadeniji.github.io/blog/the-swiss-rebuild-3-the-honest-image/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Every image had to do what text cannot: a hand-ruled grid, a portrait at real size, a favicon judged at 16px. The cover passed its brief and still failed.</description>
+      <category>Design</category>
+    </item>
+    <item>
+      <title>How does a Swiss site grow a second alphabet?</title>
+      <link>https://judeadeniji.github.io/blog/the-swiss-rebuild-4-the-glyph-layer/</link>
+      <guid isPermaLink="true">https://judeadeniji.github.io/blog/the-swiss-rebuild-4-the-glyph-layer/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Carrying the system to every page was the easy half. The hard half was adding a Nothing-style glyph layer without turning a strict site into a noisy one.</description>
+      <category>Design</category>
+    </item>
+    <item>
+      <title>What does the system forget?</title>
+      <link>https://judeadeniji.github.io/blog/the-swiss-rebuild-5-what-the-system-forgot/</link>
+      <guid isPermaLink="true">https://judeadeniji.github.io/blog/the-swiss-rebuild-5-what-the-system-forgot/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The redesign&apos;s last failures sat at the joints: a footer that stacked on mobile, a menu that stayed open, an M that read as N, and an unstyled H1 in posts.</description>
+      <category>Design</category>
+    </item>
+    <item>
+      <title>Why does go feel effortless?</title>
+      <link>https://judeadeniji.github.io/blog/why-does-go-feel-effortless/</link>
+      <guid isPermaLink="true">https://judeadeniji.github.io/blog/why-does-go-feel-effortless/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The scheduler is not the hard problem. The memory model is. A chase through Go&apos;s runtime to find out exactly what you lose when there is no garbage collector to pay for it.</description>
+      <category>Deep Dives</category>
+    </item>
+    <item>
+      <title>Why I Built Saskatoon Roofing Co.</title>
+      <link>https://judeadeniji.github.io/blog/contractor-growth-system/</link>
+      <guid isPermaLink="true">https://judeadeniji.github.io/blog/contractor-growth-system/</guid>
+      <pubDate>Tue, 25 Aug 2026 00:00:00 GMT</pubDate>
+      <description>How I designed a contractor website and growth platform around the complete journey from a potential customer requesting an estimate to a contractor managing and closing the opportunity.</description>
+      <category>Engineering</category>
+    </item>
+    <item>
+      <title>Building go-ytm: The Journey of a Terminal YouTube Music Player</title>
+      <link>https://judeadeniji.github.io/blog/building-go-ytm/</link>
+      <guid isPermaLink="true">https://judeadeniji.github.io/blog/building-go-ytm/</guid>
+      <pubDate>Wed, 22 Jul 2026 00:00:00 GMT</pubDate>
+      <description>A deep dive into the architecture and development journey of go-ytm, a terminal-based YouTube Music player built with Go, Python, and mpv.</description>
+      <category>Engineering</category>
+    </item>
+    <item>
+      <title>The Dual-Binary Deployment Stack: Managed Cloud Ergonomics on Bare Metal</title>
+      <link>https://judeadeniji.github.io/blog/dual-binary-deployment-stack/</link>
+      <guid isPermaLink="true">https://judeadeniji.github.io/blog/dual-binary-deployment-stack/</guid>
+      <pubDate>Thu, 18 Jun 2026 00:00:00 GMT</pubDate>
+      <description>How to decouple orchestration state from execution to achieve the developer experience of a managed PaaS without the overhead of Kubernetes or vendor lock-in.</description>
+      <category>Software Architecture</category>
+    </item>
+    <item>
+      <title>I&apos;m Quitting.</title>
+      <link>https://judeadeniji.github.io/blog/i-am-quitting/</link>
+      <guid isPermaLink="true">https://judeadeniji.github.io/blog/i-am-quitting/</guid>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 GMT</pubDate>
+      <description>When AI writes the boilerplate, the work moves to design, constraints, and accountability. Why I stopped defining myself as a coder.</description>
+      <category>Career</category>
+    </item>
+  </channel>
+</rss>

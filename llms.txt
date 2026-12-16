@@ -9,7 +9,8 @@
 - [Home](https://judeadeniji.github.io/): Product Engineer building interactive web applications.
 - [Work](https://judeadeniji.github.io/work/): Case studies of shipped products.
 - [About](https://judeadeniji.github.io/about/): Background, capabilities, and open source.
-- [Blog](https://judeadeniji.github.io/blog/): Articles on web development, AI orchestration, and software architecture.
+- [Blog](https://judeadeniji.github.io/blog/): Essays on design systems, interface decisions, web development, and software architecture.
+- [RSS](https://judeadeniji.github.io/rss.xml): Feed of new writing.
 - [Resume](https://judeadeniji.github.io/resume/): Printable resume — experience, projects, and competencies.
 
 ### Case Studies
@@ -19,13 +20,24 @@
 - [Testgraders — Fullstack Developer](https://judeadeniji.github.io/work/testgraders/): A global IELTS practice grading platform with automated grader distribution and bi-directional review systems.
 - [Hospio360 — Fullstack Developer](https://judeadeniji.github.io/work/hospio360/): Hotel management software covering the front desk, reservations, billing, and housekeeping.
 
+### Series
+
+- [The Swiss rebuild](https://judeadeniji.github.io/blog/series/the-swiss-rebuild/): Five parts on the December 2026 rebuild of this portfolio. The site already worked; what it lacked was a written doctrine. These parts follow what happened when it got one.
+  1. [What did this site believe before it was Swiss?](https://judeadeniji.github.io/llms/blog/the-swiss-rebuild-1-before-swiss.md): Minimal styling is not minimal composition: a quiet homepage with seven stacked sections still felt cluttered, and the rebuild began there.
+  2. [When the doctrine arrives, what survives the first pass?](https://judeadeniji.github.io/llms/blog/the-swiss-rebuild-2-the-first-wrong-pass.md): The Swiss system loaded at 12:26 and rebuilt the site in one commit. By evening, five things were wrong; only one correction came from the doctrine.
+  3. [What image does each thing deserve?](https://judeadeniji.github.io/llms/blog/the-swiss-rebuild-3-the-honest-image.md): Every image had to do what text cannot: a hand-ruled grid, a portrait at real size, a favicon judged at 16px. The cover passed its brief and still failed.
+  4. [How does a Swiss site grow a second alphabet?](https://judeadeniji.github.io/llms/blog/the-swiss-rebuild-4-the-glyph-layer.md): Carrying the system to every page was the easy half. The hard half was adding a Nothing-style glyph layer without turning a strict site into a noisy one.
+  5. [What does the system forget?](https://judeadeniji.github.io/llms/blog/the-swiss-rebuild-5-what-the-system-forgot.md): The redesign's last failures sat at the joints: a footer that stacked on mobile, a menu that stayed open, an M that read as N, and an unstyled H1 in posts.
+  Companion guides:
+  - [How to make a favicon that survives 16px](https://judeadeniji.github.io/llms/blog/favicon-that-survives-16px.md): A repeatable favicon pipeline: judge candidates at true 16px, draw a vector mark, package a multi-size .ico, and verify what browsers receive.
+  - [A one-hue opacity palette that passes WCAG AA in light and dark mode](https://judeadeniji.github.io/llms/blog/one-hue-opacity-palette.md): Build a monochrome palette from one ink hue and opacity steps, measure every text level against 4.5:1, and use the ink itself as the accent.
+  - [How to build a 3×5 dot-matrix font in CSS](https://judeadeniji.github.io/llms/blog/3x5-dot-matrix-font.md): Store a 3×5 dot-matrix alphabet as five rows of bits, render it with CSS grid, scale it by container width, and fix glyphs that collide at 16px.
+
 ### Blog Posts
 
-- [What did this site believe before it was Swiss?](https://judeadeniji.github.io/llms/blog/the-swiss-rebuild-1-before-swiss.md): Minimal styling is not minimal composition. The homepage used almost no colour and no photography, and still felt cluttered; the rebuild started from that question.
-- [When the doctrine arrives, what survives the first pass?](https://judeadeniji.github.io/llms/blog/the-swiss-rebuild-2-the-first-wrong-pass.md): At 12:26 the Swiss system loaded and the site was rebuilt in one commit. By evening, five things about that pass were wrong. Which corrections came from the doctrine, and which came from review?
-- [What image does each thing deserve?](https://judeadeniji.github.io/llms/blog/the-swiss-rebuild-3-the-honest-image.md): Every image here had to answer a question before it was drawn: what does this thing have to do that text cannot? A hero engraving, a new portrait, a mark — and the cover that passed its brief and still failed the series.
-- [How does a Swiss site grow a second alphabet?](https://judeadeniji.github.io/llms/blog/the-swiss-rebuild-4-the-glyph-layer.md): Carrying the system to every page was the easy half. The hard half was adding a Nothing-style glyph layer without turning a strict site into a noisy one.
-- [What does the system forget?](https://judeadeniji.github.io/llms/blog/the-swiss-rebuild-5-what-the-system-forgot.md): The redesign's last failures were not doctrine violations. A footer that stacked on mobile, a menu that stayed open, one letter that read as another, and a heading tag nobody had styled — each one at a joint between rules.
+- [How to build a 3×5 dot-matrix font in CSS](https://judeadeniji.github.io/llms/blog/3x5-dot-matrix-font.md): Store a 3×5 dot-matrix alphabet as five rows of bits, render it with CSS grid, scale it by container width, and fix glyphs that collide at 16px.
+- [How to make a favicon that survives 16px](https://judeadeniji.github.io/llms/blog/favicon-that-survives-16px.md): A repeatable favicon pipeline: judge candidates at true 16px, draw a vector mark, package a multi-size .ico, and verify what browsers receive.
+- [A one-hue opacity palette that passes WCAG AA in light and dark mode](https://judeadeniji.github.io/llms/blog/one-hue-opacity-palette.md): Build a monochrome palette from one ink hue and opacity steps, measure every text level against 4.5:1, and use the ink itself as the accent.
 - [Why does go feel effortless?](https://judeadeniji.github.io/llms/blog/why-does-go-feel-effortless.md): The scheduler is not the hard problem. The memory model is. A chase through Go's runtime to find out exactly what you lose when there is no garbage collector to pay for it.
 - [Why I Built Saskatoon Roofing Co.](https://judeadeniji.github.io/llms/blog/contractor-growth-system.md): How I designed a contractor website and growth platform around the complete journey from a potential customer requesting an estimate to a contractor managing and closing the opportunity.
 - [Building go-ytm: The Journey of a Terminal YouTube Music Player](https://judeadeniji.github.io/llms/blog/building-go-ytm.md): A deep dive into the architecture and development journey of go-ytm, a terminal-based YouTube Music player built with Go, Python, and mpv.
