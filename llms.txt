@@ -21,7 +21,7 @@
 
 ### Blog Posts
 
-- [What did this site believe before it was Swiss?](https://judeadeniji.github.io/llms/blog/the-swiss-rebuild-1-before-swiss.md): The redesign did not start with a doctrine. It started with a reverted experiment, a measured 12-column grid, and a hard right edge that looked correct for two hours.
+- [What did this site believe before it was Swiss?](https://judeadeniji.github.io/llms/blog/the-swiss-rebuild-1-before-swiss.md): Three hours before the Swiss doctrine arrived, this portfolio had a working design and no written rules. It started with a homepage experiment I reverted in five minutes, and a hard right edge that every measurement said was fine.
 - [When the doctrine arrives, what survives the first pass?](https://judeadeniji.github.io/llms/blog/the-swiss-rebuild-2-the-first-wrong-pass.md): At 12:26 the Swiss system loaded and the site was rebuilt in one commit. By evening, five things about that pass were wrong. Which corrections came from the doctrine, and which came from review?
 - [What image does each thing deserve?](https://judeadeniji.github.io/llms/blog/the-swiss-rebuild-3-the-honest-image.md): Every image here had to answer a question before it was drawn: what does this thing have to do that text cannot? A hero engraving, a new portrait, a mark — and the cover that passed its brief and still failed the series.
 - [How does a Swiss site grow a second alphabet?](https://judeadeniji.github.io/llms/blog/the-swiss-rebuild-4-the-glyph-layer.md): Carrying the system to every page was the easy half. The hard half was adding a Nothing-style glyph layer without turning a strict site into a noisy one.
