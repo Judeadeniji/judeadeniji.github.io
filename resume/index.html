@@ -1,140 +1,230 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Oluwaferanmi Adeniji - Resume</title><style>
+<!DOCTYPE html><html lang="en-NG"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="color-scheme" content="light dark"><meta name="theme-color" media="(prefers-color-scheme: light)" content="#fafaf9"><meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0a0a"><title>Oluwaferanmi Adeniji - Resume</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;1,300;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><style>
+        /* The resume sits on the site's token system (stone canvas/ink at
+           full/70/62 opacity, IBM Plex Sans+Mono, monochrome accent) instead
+           of its own Inter/blue-grey palette. Flush left, square eyebrow
+           markers, separation by whitespace only — no divider rules. */
         :root {
-            --text-primary: #111827;
-            --text-secondary: #4b5563;
-            --border-color: #e5e7eb;
-            --bg-color: #ffffff;
+            --canvas: #fafaf9;
+            --foreground: #1c1917;
+            --muted-foreground: rgba(28, 25, 23, 0.7);
+            --tertiary: rgba(28, 25, 23, 0.62);
+            --accent: #1c1917;
+            --space-sm: 1rem;
+            --space-md: 1.5rem;
+            --space-lg: 2.5rem;
+            --space-xl: 4rem;
         }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --canvas: #0a0a0a;
+                --foreground: #fafafa;
+                --muted-foreground: rgba(250, 250, 250, 0.7);
+                --tertiary: rgba(250, 250, 250, 0.55);
+                --accent: #fafafa;
+            }
+        }
+
+        * { box-sizing: border-box; }
 
         body {
-            font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            font-size: 13px;
-            line-height: 1.5;
-            color: var(--text-primary);
-            max-width: 800px;
+            font-family: "IBM Plex Sans", system-ui, sans-serif;
+            font-size: 15px;
+            line-height: 1.6;
+            color: var(--foreground);
+            background: var(--canvas);
+            max-width: 880px;
             margin: 0 auto;
-            padding: 40px;
-            background: var(--bg-color);
+            padding: clamp(var(--space-md), 5vw, var(--space-xl));
+            text-align: left;
         }
 
-        @media print {
-            body {
-                padding: 0;
-                margin: 0;
-                width: 100%;
-                font-size: 12px;
-            }
-            .no-print {
-                display: none !important;
-            }
-            a {
-                text-decoration: none !important;
-                color: var(--text-primary) !important;
-            }
+        ::selection {
+            background: var(--foreground);
+            color: var(--canvas);
         }
 
-        .header {
-            text-align: center;
-            margin-bottom: 24px;
+        a {
+            color: var(--foreground);
+            text-decoration: underline;
+            text-underline-offset: 4px;
+            text-decoration-color: transparent;
+            transition: text-decoration-color 200ms, color 200ms;
+        }
+
+        a:hover {
+            color: var(--muted-foreground);
+            text-decoration-color: currentColor;
+        }
+
+        :focus-visible {
+            outline: 2px solid var(--foreground);
+            outline-offset: 3px;
         }
 
         h1 {
-            font-size: 28px;
-            margin: 0 0 8px 0;
-            font-weight: 700;
-            letter-spacing: -0.5px;
+            font-size: clamp(2.75rem, 6vw, 4.5rem);
+            font-weight: 300;
+            letter-spacing: -0.035em;
+            line-height: 0.92;
+            margin: 0 0 var(--space-sm) 0;
         }
 
         .contact-info {
-            color: var(--text-secondary);
-            font-size: 12px;
-        }
-
-        .contact-info a {
-            color: var(--text-primary);
-            text-decoration: none;
-            border-bottom: 1px solid var(--border-color);
-            margin: 0 4px;
-            transition: border-color 0.2s;
-        }
-
-        .contact-info a:hover {
-            border-color: var(--text-primary);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem 1.25rem;
+            font-family: "IBM Plex Mono", monospace;
+            font-size: 0.75rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--tertiary);
         }
 
         h2 {
-            font-size: 15px;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 0.18em;
             text-transform: uppercase;
-            letter-spacing: 1px;
-            border-bottom: 1px solid var(--border-color);
-            padding-bottom: 4px;
-            margin-top: 28px;
-            margin-bottom: 16px;
-            font-weight: 600;
+            color: var(--muted-foreground);
+            margin: var(--space-xl) 0 var(--space-md) 0;
+        }
+
+        h2::before {
+            content: "";
+            flex: none;
+            width: 0.5rem;
+            height: 0.5rem;
+            background: var(--accent);
         }
 
         h3 {
-            font-size: 14px;
+            font-size: 1.125rem;
+            font-weight: 400;
+            letter-spacing: -0.01em;
             margin: 0;
-            font-weight: 600;
-            display: inline-block;
         }
 
-        p {
-            margin: 8px 0;
+        p { margin: 0; }
+
+        .summary { color: var(--muted-foreground); max-width: 65ch; }
+
+        .competencies {
+            display: grid;
+            gap: var(--space-sm);
+            margin: 0;
         }
 
-        ul {
-            margin: 6px 0 16px 0;
-            padding-left: 20px;
+        .competency { color: var(--muted-foreground); }
+
+        .competency strong {
+            color: var(--foreground);
+            font-weight: 500;
         }
 
-        li {
-            margin-bottom: 4px;
-            color: var(--text-secondary);
+        @media (min-width: 40rem) {
+            .competency {
+                display: grid;
+                grid-template-columns: 13rem 1fr;
+                gap: var(--space-sm);
+            }
         }
 
-        strong {
-            font-weight: 600;
-            color: var(--text-primary);
-        }
+        .item { margin-bottom: var(--space-lg); }
+        .item:last-child { margin-bottom: 0; }
 
         .item-header {
             display: flex;
+            flex-wrap: wrap;
             justify-content: space-between;
             align-items: baseline;
-            margin-bottom: 4px;
+            gap: 0.25rem var(--space-md);
+            margin-bottom: 0.5rem;
         }
 
+        .item-title .company { color: var(--muted-foreground); }
+
         .item-meta {
-            font-style: italic;
-            color: var(--text-secondary);
-            font-size: 12px;
+            font-family: "IBM Plex Mono", monospace;
+            font-size: 0.75rem;
+            letter-spacing: 0.08em;
+            color: var(--tertiary);
         }
 
         .project-tech {
-            font-style: italic;
-            color: var(--text-secondary);
-            font-size: 12px;
+            font-family: "IBM Plex Mono", monospace;
+            font-size: 0.75rem;
+            color: var(--tertiary);
         }
 
+        ul {
+            margin: 0;
+            padding-left: 1.25rem;
+            color: var(--muted-foreground);
+        }
+
+        li { margin-bottom: 0.35rem; }
+
+        .education { color: var(--muted-foreground); font-style: italic; }
+
+        /* The one pill on the page — an action, so the round shape is earned
+           (same arrow-in-circle idiom as the site's CTAs). Screen only. */
         .print-btn {
             position: fixed;
-            top: 20px;
-            right: 20px;
-            background: #111;
-            color: white;
+            top: 1.25rem;
+            right: 1.25rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            min-height: 2.75rem;
+            padding: 0.5rem 0.5rem 0.5rem 1.25rem;
             border: none;
-            padding: 8px 16px;
-            border-radius: 6px;
-            cursor: pointer;
-            font-size: 13px;
-            font-weight: 500;
+            border-radius: 9999px;
+            background: var(--foreground);
+            color: var(--canvas);
             font-family: inherit;
-            transition: opacity 0.2s;
+            font-size: 0.8rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: opacity 400ms cubic-bezier(0.32, 0.72, 0, 1);
         }
-        
-        .print-btn:hover {
-            opacity: 0.8;
+
+        .print-btn:hover { opacity: 0.88; }
+
+        .print-btn .arrow-circle {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex: none;
+            width: 1.6rem;
+            height: 1.6rem;
+            border-radius: 50%;
+            background: color-mix(in oklab, var(--canvas) 14%, transparent);
         }
-    </style></head><body><button class="print-btn no-print" onclick="window.print()">Export as PDF</button><div class="header"><h1>Oluwaferanmi Adeniji</h1><div class="contact-info"><a href="mailto:adenijiferanmi64@gmail.com">adenijiferanmi64@gmail.com</a> | 09048786857 | <a href="https://github.com/Judeadeniji">GitHub</a> | <a href="https://www.linkedin.com/in/feranmi-adeniji">LinkedIn</a> | <a href="https://oferanmi.netlify.app/">Portfolio</a></div></div><h2>Summary</h2><p style="color: var(--text-secondary);">Product-focused Software Engineer bridging the gap between high-performance systems engineering and modern frontend architectures. Deeply experienced in the Go and TypeScript ecosystems. I specialize in building developer tools, secure infrastructure, and end-to-end full-stack products that prioritize both developer experience and end-user impact.</p><h2>Core Competencies</h2><ul><li><strong>Languages:</strong> Go, TypeScript, JavaScript, Python</li><li><strong>Frontend:</strong> React, Next.js, Astro, TanStack Start, Tailwind CSS</li><li><strong>Backend &amp; Infrastructure:</strong> Hono, FastAPI, Cloudflare (Workers/D1/R2/KV/Durable Objects), Redis, PostgreSQL, Turso, SQLite, Docker, CI/CD</li><li><strong>Specialized:</strong> AST Manipulation, Cryptography (AES-256-GCM, Argon2), Terminal UI (Bubble Tea)</li></ul><h2>Experience</h2><div class="item"><div class="item-header"><div><h3>Product Engineer</h3> | <strong>Saskatoon Roofing Co.</strong></div><div class="item-meta">Aug 2026 | Concept Project</div></div></div><div class="item"><div class="item-header"><div><h3>Backend Developer</h3> | <strong>GoLodge</strong></div><div class="item-meta">May 2025–Present | Lagos, Nigeria (remote)</div></div><ul><li>Architected and implemented a robust booking system handling partial payments and complex multi-role authorization logic (Host, User, Admin).</li><li>Designed and engineered a fully serverless, highly-available backend on Cloudflare using Hono, Turso, and Drizzle ORM.</li><li>Implemented robust security policies, including strict cookie handling, edge-level DDoS protection via Cloudflare, and privacy-safe external API integrations.</li><li>Integrated enterprise tooling including Better-Auth for identity, PostHog for product analytics, and Sanity CMS for blog content delivery.</li></ul></div><div class="item"><div class="item-header"><div><h3>Fullstack Developer</h3> | <strong>Testgraders</strong></div><div class="item-meta">March 2025 | Freelance</div></div><ul><li>Led end-to-end architecture and deployment of a global IELTS practice grading platform utilizing Next.js and Hono.</li><li>Built a highly scalable backend architecture utilizing Cloudflare&#39;s complete serverless stack (D1, R2, KV, Durable Objects) to handle complex audio/video media uploads and global traffic routing.</li><li>Engineered a proprietary, fair-distribution algorithm to balance grader workloads and designed a bi-directional review system for quality control.</li><li>Delivered a high-performance frontend using TanStack Table to handle large grading datasets and custom Shadcn/UI for a seamless user experience.</li></ul></div><div class="item"><div class="item-header"><div><h3>Fullstack Developer</h3> | <strong>Hospio360</strong></div><div class="item-meta">Feb 2025 | Remote</div></div><ul><li>Engineered an all-in-one hotel management platform streamlining front desk operations, reservations, billing, and housekeeping.</li><li>Built a unified, high-performance dashboard that integrates real-time insights and financial tracking across departments, significantly reducing manual administration errors.</li></ul></div><h2>Technical Projects (Open Source)</h2><div class="item"><div class="item-header"><div><h3>zEnv</h3> <span class="project-tech">| Go, TypeScript, TanStack Start, Redis, PostgreSQL, Docker</span></div><div class="item-meta"><a href="https://github.com/Judeadeniji/zenv-sh">GitHub</a></div></div><ul><li>Engineered an end-to-end zero-knowledge secret management platform utilizing AES-256-GCM and Argon2 encryption.</li><li>Built a high-throughput, self-hostable Go backend to manage encrypted secrets and team-based RBAC.</li><li>Developed a native CLI tool for zero-friction CI/CD secret injection, paired with a modern TanStack Start dashboard featuring a custom client-side crypto engine.</li></ul></div><div class="item"><div class="item-header"><div><h3>go-ytm</h3> <span class="project-tech">| Go, Python, Bubble Tea, FastAPI, SQLite</span></div><div class="item-meta"><a href="https://github.com/Judeadeniji/go-ytm">GitHub</a></div></div><ul><li>Designed a feature-rich, terminal-based YouTube Music player utilizing a complex hybrid architecture.</li><li>Built an ultra-fast Go TUI (Terminal User Interface) with Vim-like keybindings, communicating with an isolated Python sidecar for robust YouTube API extraction.</li><li>Engineered offline caching systems and native Kitty terminal integrations to render high-resolution album art entirely within the terminal.</li></ul></div><div class="item"><div class="item-header"><div><h3>venndor</h3> <span class="project-tech">| Go, Cobra, Node.js, AST</span></div><div class="item-meta"><a href="https://github.com/judeadeniji/venndor">GitHub</a></div></div><ul><li>Built a high-performance CLI tool to securely vendor npm packages directly into a repository as owned source code.</li><li>Engineered intelligent package manager detection and non-destructive AST manipulations to seamlessly integrate with native workspace configurations.</li><li>Implemented robust offline Diff &amp; Patch generation enabling developers to commit local hacks/fixes that automatically re-apply over upstream version bumps.</li></ul></div><h2>Education</h2><p style="color: var(--text-secondary); font-style: italic;">Self-Taught Engineer / Active Open-Source Contributor</p></body></html>
+
+        @media print {
+            :root {
+                --canvas: #ffffff;
+                --foreground: #1c1917;
+                --muted-foreground: rgba(28, 25, 23, 0.7);
+                --tertiary: rgba(28, 25, 23, 0.62);
+                --accent: #1c1917;
+            }
+
+            body {
+                padding: 0;
+                max-width: none;
+                font-size: 13px;
+            }
+
+            .no-print { display: none !important; }
+
+            a {
+                text-decoration: none !important;
+                color: var(--foreground) !important;
+            }
+        }
+    </style></head><body><button class="print-btn no-print" onclick="window.print()"><span>Export as PDF</span><span class="arrow-circle" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></button><header><h1>Oluwaferanmi Adeniji</h1><div class="contact-info"><a href="mailto:adenijiferanmi64@gmail.com">adenijiferanmi64@gmail.com</a><span>09048786857</span><a href="https://github.com/Judeadeniji">GitHub</a><a href="https://www.linkedin.com/in/feranmi-adeniji">LinkedIn</a><a href="https://oferanmi.netlify.app/">Portfolio</a></div></header><h2>Summary</h2><p class="summary">Product-focused Software Engineer bridging the gap between high-performance systems engineering and modern frontend architectures. Deeply experienced in the Go and TypeScript ecosystems. I specialize in building developer tools, secure infrastructure, and end-to-end full-stack products that prioritize both developer experience and end-user impact.</p><h2>Core Competencies</h2><div class="competencies"><p class="competency"><strong>Languages</strong><span>Go, TypeScript, JavaScript, Python</span></p><p class="competency"><strong>Frontend</strong><span>React, Next.js, Astro, TanStack Start, Tailwind CSS</span></p><p class="competency"><strong>Backend &amp; Infrastructure</strong><span>Hono, FastAPI, Cloudflare (Workers/D1/R2/KV/Durable Objects), Redis, PostgreSQL, Turso, SQLite, Docker, CI/CD</span></p><p class="competency"><strong>Specialized</strong><span>AST Manipulation, Cryptography (AES-256-GCM, Argon2), Terminal UI (Bubble Tea)</span></p></div><h2>Experience</h2><div class="item"><div class="item-header"><h3 class="item-title">Product Engineer <span class="company">· Saskatoon Roofing Co.</span></h3><div class="item-meta">Aug 2026 · Concept Project</div></div></div><div class="item"><div class="item-header"><h3 class="item-title">Backend Developer <span class="company">· GoLodge</span></h3><div class="item-meta">May 2025–Present · Lagos, Nigeria (remote)</div></div><ul><li>Architected and implemented a robust booking system handling partial payments and complex multi-role authorization logic (Host, User, Admin).</li><li>Designed and engineered a fully serverless, highly-available backend on Cloudflare using Hono, Turso, and Drizzle ORM.</li><li>Implemented robust security policies, including strict cookie handling, edge-level DDoS protection via Cloudflare, and privacy-safe external API integrations.</li><li>Integrated enterprise tooling including Better-Auth for identity, PostHog for product analytics, and Sanity CMS for blog content delivery.</li></ul></div><div class="item"><div class="item-header"><h3 class="item-title">Fullstack Developer <span class="company">· Testgraders</span></h3><div class="item-meta">March 2025 · Freelance</div></div><ul><li>Led end-to-end architecture and deployment of a global IELTS practice grading platform utilizing Next.js and Hono.</li><li>Built a highly scalable backend architecture utilizing Cloudflare&#39;s complete serverless stack (D1, R2, KV, Durable Objects) to handle complex audio/video media uploads and global traffic routing.</li><li>Engineered a proprietary, fair-distribution algorithm to balance grader workloads and designed a bi-directional review system for quality control.</li><li>Delivered a high-performance frontend using TanStack Table to handle large grading datasets and custom Shadcn/UI for a seamless user experience.</li></ul></div><div class="item"><div class="item-header"><h3 class="item-title">Fullstack Developer <span class="company">· Hospio360</span></h3><div class="item-meta">Feb 2025 · Remote</div></div><ul><li>Engineered an all-in-one hotel management platform streamlining front desk operations, reservations, billing, and housekeeping.</li><li>Built a unified, high-performance dashboard that integrates real-time insights and financial tracking across departments, significantly reducing manual administration errors.</li></ul></div><h2>Technical Projects (Open Source)</h2><div class="item"><div class="item-header"><h3 class="item-title">zEnv <span class="project-tech">· Go, TypeScript, TanStack Start, Redis, PostgreSQL, Docker</span></h3><div class="item-meta"><a href="https://github.com/Judeadeniji/zenv-sh">GitHub</a></div></div><ul><li>Engineered an end-to-end zero-knowledge secret management platform utilizing AES-256-GCM and Argon2 encryption.</li><li>Built a high-throughput, self-hostable Go backend to manage encrypted secrets and team-based RBAC.</li><li>Developed a native CLI tool for zero-friction CI/CD secret injection, paired with a modern TanStack Start dashboard featuring a custom client-side crypto engine.</li></ul></div><div class="item"><div class="item-header"><h3 class="item-title">go-ytm <span class="project-tech">· Go, Python, Bubble Tea, FastAPI, SQLite</span></h3><div class="item-meta"><a href="https://github.com/Judeadeniji/go-ytm">GitHub</a></div></div><ul><li>Designed a feature-rich, terminal-based YouTube Music player utilizing a complex hybrid architecture.</li><li>Built an ultra-fast Go TUI (Terminal User Interface) with Vim-like keybindings, communicating with an isolated Python sidecar for robust YouTube API extraction.</li><li>Engineered offline caching systems and native Kitty terminal integrations to render high-resolution album art entirely within the terminal.</li></ul></div><div class="item"><div class="item-header"><h3 class="item-title">venndor <span class="project-tech">· Go, Cobra, Node.js, AST</span></h3><div class="item-meta"><a href="https://github.com/judeadeniji/venndor">GitHub</a></div></div><ul><li>Built a high-performance CLI tool to securely vendor npm packages directly into a repository as owned source code.</li><li>Engineered intelligent package manager detection and non-destructive AST manipulations to seamlessly integrate with native workspace configurations.</li><li>Implemented robust offline Diff &amp; Patch generation enabling developers to commit local hacks/fixes that automatically re-apply over upstream version bumps.</li></ul></div><h2>Education</h2><p class="education">Self-Taught Engineer / Active Open-Source Contributor</p></body></html>
