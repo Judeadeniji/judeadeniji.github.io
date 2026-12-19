@@ -1,6 +1,6 @@
 # Oluwaferanmi Adeniji
 
-> I work on systems people use every day — bookings, billing, dashboards — and on the unglamorous parts underneath: permissions, data shape, failure paths.
+> Software is a promise. As a product engineer, I make sure it holds — from the first idea to the people who rely on it.
 
 ## Table of Contents
 
@@ -15,10 +15,10 @@
 
 ### Case Studies
 
-- [Saskatoon Roofing Co. — Product Engineer](https://judeadeniji.github.io/work/sk-roofing/): A website concept for a Saskatoon roofing company: services and estimates for customers, and a dashboard for managing enquiries.
 - [GoLodge — Backend Developer](https://judeadeniji.github.io/work/golodge/): A booking platform built around multi-role reservations, partial payments, and host/guest workflows.
 - [Testgraders — Fullstack Developer](https://judeadeniji.github.io/work/testgraders/): A global IELTS practice grading platform with automated grader distribution and bi-directional review systems.
 - [Hospio360 — Fullstack Developer](https://judeadeniji.github.io/work/hospio360/): Hotel management software covering the front desk, reservations, billing, and housekeeping.
+- [Saskatoon Roofing Co. — Product Engineer](https://judeadeniji.github.io/work/sk-roofing/): A website concept for a Saskatoon roofing company: services and estimates for customers, and a dashboard for managing enquiries.
 
 ### Series
 
